@@ -1,0 +1,27 @@
+# Jenkins CI/CD Pipeline
+
+## Overview
+
+Jenkins is used to implement Continuous Integration and Continuous Deployment (CI/CD) for the Edublitz B2B Medical ERP application.
+
+## Pipeline Objectives
+
+- Automate application build process.
+- Build Docker images.
+- Push Docker images to Amazon ECR.
+- Deploy application to Amazon EKS.
+
+## CI/CD Workflow
+
+Developer → GitHub → Jenkins → Build → Docker Image → Amazon ECR → Amazon EKS
+
+## Pipeline Status
+
+The Jenkins CI/CD pipeline has been successfully implemented and tested.
+
+## Benefits
+
+- Automated deployment
+- Reduced manual effort
+- Consistent application builds
+- Faster deployment process
