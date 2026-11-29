@@ -1,0 +1,39 @@
+# System Architecture
+
+## Project Architecture
+
+The Edublitz B2B Medical ERP application follows a microservices-based architecture.
+
+## Application Components
+
+### Frontend
+Hosted on Amazon S3.
+
+### Backend
+Deployed on Amazon EKS.
+
+The backend consists of:
+- User Service
+- Product Service
+- Order Service
+
+### Containerization
+Docker is used to containerize backend microservices.
+
+### Container Registry
+Amazon ECR stores Docker images.
+
+### Orchestration
+Amazon EKS manages backend containers.
+
+### Networking
+AWS Application Load Balancer and Kubernetes Ingress manage incoming API traffic.
+
+### Database
+MongoDB Atlas is used for database management.
+
+### CI/CD
+Jenkins is used to automate the application deployment pipeline.
+
+### DNS
+AWS Route 53 manages application domain routing.
